@@ -1,0 +1,42 @@
+/* Cor Azul NexusPay */
+.bg-nexus {
+    background-color: #0d47a1 !important; /* Azul escuro vibrante */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Botões de Ação Redondos */
+.action-btn {
+    width: 65px;
+    height: 65px;
+    border-radius: 50% !important;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1565c0;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.action-btn:hover {
+    background-color: #0d47a1;
+    transform: translateY(-2px);
+    transition: all 0.2s;
+}
+
+/* Estilo do Cartão de Crédito */
+.credit-card {
+    background: linear-gradient(135deg, #1565c0 0%, #0d47a1 100%) !important;
+    border-radius: 16px !important;
+}
+
+/* Ajustes Gerais */
+.navbar svg {
+    vertical-align: middle;
+}
+
+.list-group-item-action:hover {
+    background-color: #f0f2f5;
+    color: #0d47a1;
+}
